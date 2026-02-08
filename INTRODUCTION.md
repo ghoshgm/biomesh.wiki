@@ -1,4 +1,4 @@
-# Introduction
+# INTRODUCTION
 
 This document provides an overview of the terminology used in BioMesh.
 
