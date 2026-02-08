@@ -1,4 +1,3 @@
-# Install instructions
 
 This document provides detailed information about building and installing the source code on Unix machines.
 
